@@ -1,26 +1,49 @@
-[![An image of @lailawulandarii's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/lailawulandarii)](https://holopin.io/@lailawulandarii)
-# 💫 About Me:
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9A4DFF&width=435&lines=Hi%2C+I'm+Laila+Wulandari+👋)](https://git.io/typing-svg)
+<div align="center">
 
-Informatics Engineering student passionate about web development and design.  
-I love crafting user-friendly websites and exploring how artificial intelligence can create real impact.  
-Currently diving into Laravel, modern web practices, and AI-powered solutions to bring ideas to life.  
+![banner](https://githubstatss.vercel.app/api/card/banner?name=Laila+Wulandari&subtitle=Half+code%2C+half+chaos%2C+fully+caffeinated.&theme=radical)
 
-🚀 Always open to collaborate — let’s build something meaningful together!        
+[![GitHub](https://githubstatss.vercel.app/api/badge?message=GitHub&color=181717&logo=github)](https://github.com/LailaWulandarii) [![Website](https://githubstatss.vercel.app/api/badge?message=Website&color=255E63&logo=globe)](https://portfolio-laila-wulandari.vercel.app/)
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![LailaWulandarii's GitHub stats](https://githubstatss.vercel.app/api/card/stats?username=LailaWulandarii&theme=radical)
+![GitHub Streak](https://githubstatss.vercel.app/api/card/streak?username=LailaWulandarii&theme=radical)
+![Top Languages](https://githubstatss.vercel.app/api/card/top-langs?username=LailaWulandarii&theme=radical)
+
+</div>
+
+## 📈 Activity Graph
+
+<div align="center">
+
+[![Activity Graph](https://githubstatss.vercel.app/api/card/activity?username=LailaWulandarii&theme=radical)](https://github.com/LailaWulandarii)
+
+</div>
+
+## 🏆 Trophies
+
+<div align="center">
+
+![Trophies](https://githubstatss.vercel.app/api/card/trophies?username=LailaWulandarii&theme=radical)
+
+</div>
+
+<div align="center">
+
+## 🛠️ Tech Stack
+
+![PHP](https://githubstatss.vercel.app/api/badge?message=PHP&color=4F5D95) ![Jupyter Notebook](https://githubstatss.vercel.app/api/badge?message=Jupyter+Notebook&color=DA5B0B)
+
+</div>
 
 ---
 
-# 💻 Tech Stack:
-| Web | Mobile | Design |
-|-----|--------|--------|
-| <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,bootstrap,vue,nodejs,sass,python" /> | <img src="https://skillicons.dev/icons?i=flutter,dart,java" /> | <img src="https://skillicons.dev/icons?i=figma" /> |
+<div align="center">
 
-| Database & Cloud | Data Science | Tools |
-|------------------|--------------|-------|
-| <img src="https://skillicons.dev/icons?i=mysql,aws,vercel" /> | <img src="https://skillicons.dev/icons?i=python" />  | <img src="https://skillicons.dev/icons?i=git,github,notion" /> |
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=LailaWulandarii&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=LailaWulandarii&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br/>
----
+<sub>✨ Generated with <a href="https://githubstatss.vercel.app/readme">GitHubStats</a></sub>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
